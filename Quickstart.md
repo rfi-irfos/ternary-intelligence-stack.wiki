@@ -1,4 +1,4 @@
-<html><head></head><body><p>Absolutely — <strong>Quick Start</strong> should be the page that turns curiosity into the <em>first successful interaction</em>.</p><p>The rule here is simple:</p><blockquote><p>someone should be able to go from “what is this?” to “I ran my first <code>.tern</code> file” in under 3 minutes.</p></blockquote><p>That means:</p><ul><li><p>minimal theory</p></li><li><p>copy-paste ready</p></li><li><p>visible success fast</p></li><li><p>one tiny example</p></li><li><p>next steps links</p></li></ul><p>Here’s a clean <strong><code>Quick Start.md</code></strong> page in Markdown for your wiki.</p><hr><pre><code class="language-md"># Quick Start
+# Quick Start
 
 Welcome to **Ternlang** — the balanced ternary programming language and runtime at the core of the **Ternary Intelligence Stack (TIS)**.
 
