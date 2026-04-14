@@ -217,12 +217,3 @@ ternlang repl
 ```
 
 ---
-
-## Next Pages
-
-- [[Language Basics]]
-- [[Syntax Reference]]
-- [[BET Virtual Machine]]
-- [[Sparse Inference Engine]]
-- [[MoE-13 Orchestrator]]
-- [[REST API Reference]]
