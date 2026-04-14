@@ -14,8 +14,10 @@ The objective is to:
 
 ## Requirements
 
+Before starting, ensure the following tools are available:
+
 - Rust toolchain (`cargo`, stable)
-- Linux / macOS / Windows terminal
+- terminal environment (Linux / macOS / Windows)
 - Git *(optional, for source build)*
 
 Verify Cargo:
@@ -28,7 +30,7 @@ cargo --version
 
 ## Install the CLI
 
-Install via Cargo:
+Install the Ternlang CLI via Cargo:
 
 ```bash
 cargo install ternlang-cli
@@ -40,7 +42,7 @@ Validate installation:
 ternlang --help
 ```
 
-Expected command set includes:
+Expected command groups include:
 
 ```text
 run
@@ -55,13 +57,13 @@ translate
 
 ## Create a Minimal Program
 
-Create a file:
+Create a new file:
 
 ```bash
 touch quickstart.tern
 ```
 
-Insert:
+Insert the following:
 
 ```ternlang
 fn classify(signal: trit) -> trit {
@@ -103,7 +105,7 @@ This validates:
 
 - parser
 - AST generation
-- exhaustive match logic
+- exhaustive ternary match logic
 - BET VM execution
 
 ---
@@ -116,13 +118,13 @@ This validates:
 | `tend` | neutral | uncertainty / hold |
 | `affirm` | positive | accept / proceed |
 
-The `tend` state is a first-class uncertainty signal.
+The `tend` state acts as a formal uncertainty carrier.
 
 ---
 
 ## Use the REPL
 
-Launch the interactive environment:
+Launch the interactive shell:
 
 ```bash
 ternlang repl
@@ -166,7 +168,24 @@ quickstart.bet
 
 ---
 
-## Run an Example
+## Explore the Standard Library
+
+Browse the full standard library modules:
+
+https://github.com/eriirfos-eng/ternary-intelligence-stack/tree/main/ternlang-root/stdlib
+
+This includes:
+
+- `std::*`
+- `ml::*`
+- `nn::*`
+- `stats::*`
+- `vision::*`
+- `qnn::*`
+
+---
+
+## Run an Example Program
 
 Execute a built-in example:
 
@@ -174,10 +193,17 @@ Execute a built-in example:
 ternlang run examples/05_medical_triage.tern
 ```
 
-Additional examples:
+Browse the full example collection:
 
-- [[Example Library]]
-- [[Standard Library]]
+https://github.com/eriirfos-eng/ternary-intelligence-stack/tree/fd4f3f9417385396760ff62d52fda86ab0cb4b2b/ternlang-root/examples
+
+Examples include:
+
+- medical triage
+- aerospace systems
+- infrastructure control
+- finance
+- AI agent workflows
 
 ---
 
