@@ -1,0 +1,1 @@
+Welcome to the official technical wiki for the Ternary Intelligence Stack. This repository houses the core infrastructure for ternlang, a systems programming language and runtime environment engineered to bridge the gap between traditional binary hardware and the future of ternary-optimized AI, and this Wiki serves as Documentation support for the ongoing active development. 
