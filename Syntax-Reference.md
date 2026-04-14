@@ -390,9 +390,3 @@ https://github.com/eriirfos-eng/ternary-intelligence-stack/tree/main/ternlang-ro
 
 ---
 
-## Next Pages
-
-- [[Standard Library]]
-- [[BET Virtual Machine]]
-- [[Sparse Inference Engine]]
-- [[MoE-13 Orchestrator]]
