@@ -246,10 +246,3 @@ Includes:
 :contentReference[oaicite:3]{index=3}
 
 ---
-
-## Next Pages
-
-- [[Syntax Reference]]
-- [[Standard Library]]
-- [[BET Virtual Machine]]
-- [[Sparse Inference Engine]]
